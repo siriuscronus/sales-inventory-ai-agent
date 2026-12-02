@@ -1,6 +1,6 @@
 # Diagramas de Secuencia
 
-## Agente de IA de Ventas e Inventario para Piedmont Metals
+## Agente de IA de Ventas e Inventario para el sector de distribución de materiales de construcción
 
 Este documento muestra los principales flujos de ejecución del prototipo.
 
