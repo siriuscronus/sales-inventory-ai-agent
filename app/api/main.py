@@ -9,7 +9,7 @@ from app.agent.orchestrator import run_agent
 # ---------------------------------------------------------
 
 app = FastAPI(
-    title="Piedmont Metals Sales & Inventory AI Agent",
+    title="Building Materials Sales & Inventory AI Agent",
     description=(
         "API académica para consultas de ventas, "
         "inventario y conocimiento documental."
@@ -47,7 +47,7 @@ def root():
 
     return {
         "service": (
-            "Piedmont Metals Sales & Inventory AI Agent"
+            "Building Materials Sales & Inventory AI Agent"
         ),
         "version": "1.0.0",
         "status": "running",
