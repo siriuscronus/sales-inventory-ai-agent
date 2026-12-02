@@ -1,6 +1,6 @@
 # Arquitectura Lógica
 
-## Agente de IA de Ventas e Inventario para Piedmont Metals
+## Agente de IA de Ventas e Inventario para el sector de distribución de materiales de construcción
 
 ## Objetivo
 
