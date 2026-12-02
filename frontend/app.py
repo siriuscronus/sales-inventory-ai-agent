@@ -11,7 +11,7 @@ API_URL = f"{API_BASE_URL}/agent"
 HEALTH_URL = f"{API_BASE_URL}/health"
 
 st.set_page_config(
-    page_title="Piedmont Metals | Asistente IA",
+    page_title="Materiales de Construcción | Asistente IA",
     page_icon="🤖",
     layout="wide",
 )
@@ -130,7 +130,7 @@ suggested_query = None
 api_online = api_is_available()
 
 with st.sidebar:
-    st.title("Piedmont Metals")
+    st.title("Materiales de Construcción")
     st.caption("Asistente IA de Ventas e Inventario")
 
     st.divider()
@@ -400,7 +400,7 @@ if user_query:
 st.markdown(
     """
     <div class="pm-footer">
-        Piedmont Metals Sales & Inventory AI Agent ·
+        Building Materials Sales & Inventory AI Agent ·
         Prototipo académico con FastAPI, RAG, Qdrant, Gemini y MCP
     </div>
     """,
