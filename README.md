@@ -6,7 +6,7 @@
 
 **Status:** Academic proof of concept · Python 3.13 · Project version 0.1.0
 
-This educational prototype explores how AI orchestration can support sales and inventory queries by combining structured operational data, document retrieval and a language model. It is not an official Piedmont Metals system, uses fictional data and has no production integration.
+This educational prototype explores how AI orchestration can support sales and inventory queries by combining structured operational data, document retrieval and a language model. It uses fictional data for educational demonstration and is not an official company system or a production integration.
 
 ### Business problem and design approach
 
@@ -56,19 +56,19 @@ The original project documentation records 13 passing tests. This is a reported 
 
 ## Documentación en español
 
-### Agente de IA de Ventas e Inventario para Piedmont Metals
+### Agente de IA de Ventas e Inventario para el sector de distribución de materiales de construcción
 
 ## Aviso académico
 
 Este repositorio contiene un prototipo académico desarrollado exclusivamente con fines educativos y de demostración.
 
-No constituye un sistema oficial de Piedmont Metals ni está conectado a ningún entorno de producción. Los productos, precios, cantidades de inventario, políticas y procedimientos utilizados en el proyecto son datos ficticios creados para demostrar el funcionamiento de la solución.
+No constituye un sistema oficial de ninguna empresa ni está conectado a ningún entorno de producción. Los productos, precios, cantidades de inventario, políticas y procedimientos utilizados en el proyecto son datos ficticios creados para demostrar el funcionamiento de la solución.
 
 ---
 
 ## Descripción
 
-El **Agente de IA de Ventas e Inventario para Piedmont Metals** es un prototipo conversacional orientado a apoyar consultas relacionadas con ventas, inventario y procedimientos operativos.
+El **Agente de IA de Ventas e Inventario para el sector de distribución de materiales de construcción** es un prototipo conversacional orientado a apoyar consultas relacionadas con ventas, inventario y procedimientos operativos.
 
 El sistema permite consultar:
 
