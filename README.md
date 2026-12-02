@@ -1,4 +1,62 @@
-# Agente de IA de Ventas e Inventario para Piedmont Metals
+# Sales & Inventory AI Agent | Academic Prototype
+
+[English overview](#english-overview) · [Documentación en español](#documentación-en-español)
+
+## English overview
+
+**Status:** Academic proof of concept · Python 3.13 · Project version 0.1.0
+
+This educational prototype explores how AI orchestration can support sales and inventory queries by combining structured operational data, document retrieval and a language model. It is not an official Piedmont Metals system, uses fictional data and has no production integration.
+
+### Business problem and design approach
+
+Commercial teams often need to look up stock, prices, SKUs, quotations and procedures across different sources. This prototype demonstrates a unified conversational interface, with a clear separation between operational facts retrieved from SQLite, documentary knowledge retrieved through RAG and Qdrant, and complex responses generated with Gemini. Simple queries may be resolved without invoking the LLM.
+
+### Logical architecture
+
+```mermaid
+flowchart LR
+    U[Business user] --> UI[Streamlit]
+    UI --> API[FastAPI]
+    API --> S[Security controls]
+    S --> A[Agent orchestrator]
+    A --> T[Business tools]
+    T --> DB[(SQLite)]
+    A --> R[RAG service]
+    R --> Q[(Qdrant)]
+    A --> L[Google Gemini]
+    C[MCP client] --> M[MCP server]
+    M --> T
+    M --> R
+```
+
+The MCP server exposes six tools using the same business logic: inventory lookup, low-stock detection, price lookup, product search, quotation calculation and knowledge retrieval.
+
+### Interfaces and validation
+
+| Interface | Purpose |
+|---|---|
+| GET /health | API health check |
+| POST /agent | Submit a query (1–2,000 characters) |
+| Streamlit | Conversational interface |
+| MCP /mcp (port 8001) | Streamable HTTP tool interface |
+
+The original project documentation records 13 passing tests. This is a reported result, not a newly executed test run. See the Spanish documentation below for setup and test commands.
+
+### Engineering boundaries and next steps
+
+- Basic input and domain controls are not a substitute for production authentication or authorization.
+- Run the services in a trusted development environment; do not expose the unauthenticated API or MCP endpoint publicly.
+- ERP integration, production deployment and advanced authentication remain outside the current scope.
+- Future evaluation should measure factual accuracy, retrieval relevance, response latency and cost per query. No measured business savings are claimed.
+
+[Architecture](docs/architecture.md) · [Sequence diagrams](docs/sequence-diagram.md)
+
+---
+
+## Documentación en español
+
+### Agente de IA de Ventas e Inventario para Piedmont Metals
 
 ## Aviso académico
 
