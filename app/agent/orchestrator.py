@@ -91,7 +91,7 @@ def handle_basic_conversation(query: str) -> dict | None:
             "intent": "greeting",
             "answer": (
                 "¡Hola! Buenas tardes. Soy el agente de "
-                "ventas e inventario de Piedmont Metals.\n\n"
+                "ventas e inventario del sector de distribución de materiales de construcción.\n\n"
                 "Puedo ayudarle con consultas de "
                 "**inventario, precios, productos, "
                 "cotizaciones y procedimientos**.\n\n"
@@ -420,7 +420,7 @@ def build_out_of_scope_response() -> dict:
             "por lo que no puedo apoyarle con ese tema.\n\n"
             "Puedo ayudarle con consultas relacionadas con "
             "**inventario, precios, productos, cotizaciones, "
-            "ventas y procedimientos de Piedmont Metals**.\n\n"
+            "ventas y procedimientos del sector de distribución de materiales de construcción**.\n\n"
             "Por ejemplo, puede preguntarme:\n\n"
             "- ¿Tenemos lumber 2x6-16?\n"
             "- ¿Cuál es el precio del SKU IJOIST-16-20?\n"
@@ -1398,7 +1398,7 @@ indícalo claramente.
 
 Mantén la respuesta exclusivamente enfocada en ventas,
 inventario, productos, cotizaciones y procedimientos
-relacionados con Piedmont Metals.
+relacionados con la distribución de materiales de construcción.
 
 Responde en español de forma profesional, clara y breve.
 """
@@ -1407,7 +1407,7 @@ Responde en español de forma profesional, clara y breve.
         prompt=prompt,
         system_instruction=(
             "Eres el Sales & Inventory AI Agent de un "
-            "prototipo académico para Piedmont Metals. "
+            "prototipo académico para el sector de distribución de materiales de construcción. "
             "Tu ámbito está limitado a ventas, inventario, "
             "productos, cotizaciones y procedimientos "
             "operativos. Debes utilizar exclusivamente "
