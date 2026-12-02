@@ -25,7 +25,7 @@ from app.tools.quotes import (
 # =========================================================
 
 mcp = MCPServer(
-    "Piedmont Metals Sales & Inventory MCP"
+    "Building Materials Sales & Inventory MCP"
 )
 
 
